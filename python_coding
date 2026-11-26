@@ -56,3 +56,16 @@ if p==arm:
     print("armstrong")
 else:
     print("nota arm")  
+
+fib=16
+
+pre1=0
+pre2=1
+
+print(pre1)
+print(pre2)
+for i in range(fib):
+    temp=pre1+pre2
+    print(temp)
+    pre1=pre2
+    pre2=temp
