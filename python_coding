@@ -12,3 +12,32 @@ if prime:
     print("Prime")
 else:
     print("Not prime")
+
+
+s="madam"
+n=123321
+original=n
+p=0
+l=[]
+
+for i in s:
+    l.insert(0,i)
+
+l="".join(l)
+if s==l:
+    print("palan")
+else:
+    print("not palen")
+
+while n > 0:
+    d=n%10
+    p=(p*10)+d
+    n=n//10
+    
+if original == p:
+    print("palen number")
+else:
+    print(p)
+    print(n)
+    
+    
