@@ -40,4 +40,19 @@ else:
     print(p)
     print(n)
     
+  n=1634
+arm=n
+p=0
+power=len(str(n))
+def fun(a,k):
+    return a ** k
     
+while n>0:
+    digit=n%10
+    p=p+fun(digit,power)
+    n=n//10
+
+if p==arm:
+    print("armstrong")
+else:
+    print("nota arm")  
